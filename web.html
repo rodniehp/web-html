@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Rodnie</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body class="relative text-white font-sans">
+
+  <!-- Background GIF with overlay -->
+  <div class="absolute inset-0 -z-10">
+    <img src="https://media.giphy.com/media/U3qYN8S0j3bpK/giphy.gif" alt="background gif"
+      class="w-full h-full object-cover">
+    <div class="absolute inset-0 bg-black/70"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="flex justify-between items-center px-8 py-6 sticky top-0 bg-[#0a0a0f]/80 backdrop-blur z-50">
+    <!-- Logo with text -->
+    <a href="#home" class="flex items-center space-x-3">
+      <img src="https://i.pinimg.com/736x/10/b6/18/10b618522a3455c51c94be4e519410b8.jpg" alt="Rodnie Logo"
+        class="w-10 h-10 rounded-full border-2 border-purple-400">
+      <h1 class="text-2xl font-bold text-purple-400">KAHLIL</h1>
+    </a>
+    <ul class="flex space-x-8">
+      <li><a href="#home" class="hover:text-purple-400 transition">Home</a></li>
+      <li><a href="#about" class="hover:text-purple-400 transition">About</a></li>
+      <li><a href="#portfolio" class="hover:text-purple-400 transition">Portfolio</a></li>
+      <li><a href="#contact" class="hover:text-purple-400 transition">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="flex flex-col md:flex-row items-center justify-between px-10 md:px-20 py-20 relative z-10">
+    <div class="max-w-xl">
+      <span class="px-3 py-1 rounded-full bg-purple-900/30 text-purple-300 text-sm">⚡ Ready to Innovate</span>
+      <h2 class="text-5xl md:text-6xl font-extrabold mt-6">
+        Frontend <span
+          class="bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent">Developer</span>
+      </h2>
+      <p class="mt-4 text-lg text-gray-300">Network & AMA student</p>
+      <p class="mt-2 text-gray-400 leading-relaxed">Hi, I'm Rodnie 👋</p>
+
+      <!-- Tech Stack -->
+      <div class="flex flex-wrap gap-3 mt-6">
+        <span class="px-4 py-1 bg-gray-800 rounded-full">React</span>
+        <span class="px-4 py-1 bg-gray-800 rounded-full">Javascript</span>
+        <span class="px-4 py-1 bg-gray-800 rounded-full">Node.js</span>
+        <span class="px-4 py-1 bg-gray-800 rounded-full">Tailwind</span>
+      </div>
+
+      <!-- Buttons -->
+      <div class="flex space-x-4 mt-8">
+        <a href="#portfolio"
+          class="px-6 py-3 bg-purple-500 hover:bg-purple-600 rounded-xl font-medium transition">Projects</a>
+        <a href="#contact" class="px-6 py-3 bg-gray-800 hover:bg-gray-700 rounded-xl font-medium transition">Contact</a>
+      </div>
+
+      <!-- Socials -->
+      <div class="flex space-x-6 mt-8 text-xl text-gray-400">
+        <a href="https://github.com/" target="_blank" class="hover:text-purple-400"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/" target="_blank" class="hover:text-purple-400"><i
+            class="fab fa-linkedin"></i></a>
+        <a href="https://instagram.com/" target="_blank" class="hover:text-purple-400"><i
+            class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+
+    <!-- Illustration -->
+    <div class="mt-10 md:mt-0">
+      <img src="https://mir-s3-cdn-cf.behance.net/project_modules/hd/06f21a161921919.63cd7887d0a70.gif" alt="coding gif"
+        class="w-80 md:w-[420px] rounded-2xl shadow-lg">
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="px-10 md:px-20 py-20 relative z-10">
+    <h2 class="text-4xl font-bold text-purple-400 mb-6">About Me</h2>
+    <p class="text-gray-300 max-w-3xl leading-relaxed">
+      I am a passionate frontend developer and network & AMA student. My focus is on crafting responsive,
+      functional, and user-friendly web applications using modern technologies. I enjoy solving problems,
+      building digital products, and continuously learning new tools.
+    </p>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="px-10 md:px-20 py-20 relative z-10">
+    <h2 class="text-4xl font-bold text-purple-400 mb-10">Projects</h2>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-gray-800 rounded-xl p-6 shadow hover:shadow-purple-500/30 transition">
+        <h3 class="text-xl font-semibold mb-2">Project One</h3>
+        <p class="text-gray-400 mb-4">A modern web app built with React and TailwindCSS.</p>
+        <a href="#" class="text-purple-400 hover:underline">View Project</a>
+      </div>
+      <div class="bg-gray-800 rounded-xl p-6 shadow hover:shadow-purple-500/30 transition">
+        <h3 class="text-xl font-semibold mb-2">Project Two</h3>
+        <p class="text-gray-400 mb-4">A Node.js backend service with REST API integration.</p>
+        <a href="#" class="text-purple-400 hover:underline">View Project</a>
+      </div>
+      <div class="bg-gray-800 rounded-xl p-6 shadow hover:shadow-purple-500/30 transition">
+        <h3 class="text-xl font-semibold mb-2">Project Three</h3>
+        <p class="text-gray-400 mb-4">A responsive portfolio website with animations.</p>
+        <a href="#" class="text-purple-400 hover:underline">View Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="px-10 md:px-20 py-20 relative z-10">
+    <h2 class="text-4xl font-bold text-purple-400 mb-6">Contact Me</h2>
+
+    <!-- Contact Links with Icons -->
+    <div class="mb-6 flex flex-col md:flex-row md:space-x-8 space-y-3 md:space-y-0 text-lg">
+      <!-- GitHub -->
+      <a href="https://github.com/yourusername" target="_blank"
+        class="flex items-center hover:text-purple-400 transition">
+        <img src="https://cdn0.iconfinder.com/data/icons/octicons/1024/mark-github-512.png" alt="GitHub Logo"
+          class="w-6 h-6 mr-2">
+        https://github.com/rodniehp
+      </a>
+
+      <!-- LinkedIn -->
+      <a href="https://linkedin.com/in/yourusername" target="_blank"
+        class="flex items-center hover:text-purple-400 transition">
+        <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn Logo" class="w-6 h-6 mr-2">
+        linkedin.com/in/yourusername
+      </a>
+
+      <!-- Email -->
+      <a href="mailto:your.email@gmail.com" class="flex items-center hover:text-purple-400 transition">
+        <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email Icon" class="w-6 h-6 mr-2">
+        your.email@gmail.com
+      </a>
+    </div>
+
+    <!-- Contact Form -->
+    <form class="max-w-xl space-y-4" method="POST" action="/send-message">
+      <input type="text" name="name" placeholder="Your Name"
+        class="w-full px-4 py-3 rounded-lg bg-gray-900 text-white border border-gray-700 focus:border-purple-400 outline-none"
+        required>
+      <input type="email" name="email" placeholder="Your Email"
+        class="w-full px-4 py-3 rounded-lg bg-gray-900 text-white border border-gray-700 focus:border-purple-400 outline-none"
+        required>
+      <textarea name="message" placeholder="Your Message" rows="5"
+        class="w-full px-4 py-3 rounded-lg bg-gray-900 text-white border border-gray-700 focus:border-purple-400 outline-none"
+        required></textarea>
+      <button type="submit" class="px-6 py-3 bg-purple-500 hover:bg-purple-600 rounded-xl font-medium transition">Send
+        Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="text-center py-6 text-gray-500 text-sm border-t border-gray-800 relative z-10">
+    © 2025 Rodnie. Built with ❤️ using TailwindCSS.
+  </footer>
+
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/a2e0e6ad0f.js" crossorigin="anonymous"></script>
+</body>
+
+</html>
